@@ -9,7 +9,7 @@ all:
   type: builtin
   configure: --with-zip
   build_dep: [libzip-dev]
-  run_dep: [libzip4]
+  run_dep: [libzip5]
 
 7.3:
   type: builtin

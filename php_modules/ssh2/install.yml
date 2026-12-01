@@ -7,6 +7,6 @@
 
 all:
   type: pecl
-  version: 1.2
+  version: 1.6.1
   build_dep: [libssh2-1-dev]
   run_dep: [libssh2-1]

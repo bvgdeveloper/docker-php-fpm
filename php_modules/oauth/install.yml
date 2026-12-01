@@ -28,3 +28,7 @@ all:
 5.2:
   type: pecl
   version: 1.2.3
+
+8.3:
+  type: pecl
+  build_dep: [libpcre2-dev, libcurl4-openssl-dev]

@@ -1,5 +1,12 @@
 ---
 
 # Available Jinja2 variables:
-# ---------------------------
+# -------------------------
 # * {{ php_all_versions }}:  Array of all PHP versions
+
+
+all:
+  type: builtin
+  configure: --with-adabas=no --with-unixODBC
+  build_dep: [unixodbc-dev]
+  run_dep: [unixodbc]

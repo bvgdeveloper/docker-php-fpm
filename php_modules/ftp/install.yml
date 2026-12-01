@@ -5,4 +5,6 @@
 # * {{ php_all_versions }}:  Array of all PHP versions
 
 
-already_avail: "{{ php_all_versions }}"
+all:
+  type: builtin
+  configure: --enable-ftp

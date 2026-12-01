@@ -3,3 +3,5 @@
 Makefile.docker
 Makefile.lint
 Makefile.python
+.idea/
+.directory

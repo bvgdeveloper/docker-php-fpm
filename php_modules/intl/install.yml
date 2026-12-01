@@ -8,7 +8,7 @@
 all:
   type: builtin
   build_dep: [libicu-dev]
-  run_dep: [libicu67]
+  run_dep: [libicu76]
 
 7.2:
   type: builtin

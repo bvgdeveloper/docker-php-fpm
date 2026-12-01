@@ -10,4 +10,4 @@ already_avail: [8.0, 8.1, 8.2]
 all:
   type: builtin
   build_dep: [libffi-dev]
-  run_dep: [libffi7]
+  run_dep: [libffi8]

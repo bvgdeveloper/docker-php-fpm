@@ -8,7 +8,7 @@
 all:
   type: builtin
   build_dep: [libtidy-dev]
-  run_dep: [libtidy5deb1]
+  run_dep: [libtidy58]
 
 7.0:
   type: builtin

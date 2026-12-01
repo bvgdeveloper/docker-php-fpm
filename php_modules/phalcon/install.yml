@@ -8,16 +8,10 @@
 all:
   type: git
   git_url: https://github.com/phalcon/cphalcon
-  git_ref: |
-    $(git for-each-ref --format='%(*creatordate:raw)%(creatordate:raw) %(refname)' refs/tags \
-      | sort -V \
-      | sed 's/^.*tags\///g' \
-      | grep -E '^v[.0-9]+$' \
-      | tail -1 \
-    ) \
+  git_ref: $(git for-each-ref --format='%(*creatordate:raw)%(creatordate:raw) %(refname)' refs/tags | sort -V | sed 's/^.*tags\///g' | grep -E '^v[.0-9]+$' | tail -1)
   command: cd build && ./install
-  build_dep: [libpcre3-dev, re2c]
-  run_dep: []
+  build_dep: [ libpcre3-dev, re2c ]
+  run_dep: [ ]
 
 7.3:
   type: git
@@ -66,3 +60,11 @@ all:
   git_url: https://github.com/phalcon/cphalcon
   git_ref: phalcon-v2.0.9
   command: cd build && ./install
+
+8.3:
+  type: git
+  git_url: https://github.com/phalcon/cphalcon
+  git_ref: $(git for-each-ref --format='%(*creatordate:raw)%(creatordate:raw) %(refname)' refs/tags | sort -V | sed 's/^.*tags\///g' | grep -E '^v[.0-9]+$' | tail -1)
+  command: cd build && ./install
+  build_dep: [ libpcre2-dev, re2c ]
+  run_dep: [ ]
